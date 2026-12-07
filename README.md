@@ -10,11 +10,6 @@ Before that I built autonomous robots and soft robotic systems as a research ass
 
 - [GIM6010-48 Motor Calibration Tool](https://github.com/mrtndy/Steadywin-GIM6010-48-Calibration-Tool): desktop tool for calibrating and tuning GIM6010-48 gear motors over RS485 and CAN bus, with guided PI tuning, step-response tests, and live telemetry plotting
 - [Cycloidal Reducer Design Tool](https://github.com/mrtndy/Cycloidal-Reducer-Design-Tool): browser-based parametric cycloidal drive designer with a live mesh visualizer, curvature and pressure-angle checks, and DXF export for manufacturing
-- [PDF Merger](https://github.com/mrtndy/pdf-merger): desktop application for merging PDFs and extracting pages, with thumbnail previews and file validation
-
-## Notes
-
-- [Data Structures and Algorithms course notes](https://github.com/mrtndy/Data-Structures-and-Algorithms---Course-Notes): notes and exercises from the University of California San Diego specialization on Coursera
 
 ## Links
 
