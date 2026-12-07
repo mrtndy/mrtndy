@@ -10,7 +10,6 @@ Before that I built autonomous robots and soft robotic systems as a research ass
 
 - [GIM6010-48 Motor Calibration Tool](https://github.com/mrtndy/Steadywin-GIM6010-48-Calibration-Tool): desktop tool for calibrating and tuning GIM6010-48 gear motors over RS485 and CAN bus, with guided PI tuning, step-response tests, and live telemetry plotting
 - [Cycloidal Reducer Design Tool](https://github.com/mrtndy/Cycloidal-Reducer-Design-Tool): browser-based parametric cycloidal drive designer with a live mesh visualizer, curvature and pressure-angle checks, and DXF export for manufacturing
-- [Local Speech-to-Speech Assistant](https://github.com/mrtndy/local-s2s-assistant): fully local voice assistant (voice activity detection, faster-whisper speech recognition on CUDA, an Ollama language model, Piper text-to-speech) with silence detection and timing metrics
 - [PDF Merger](https://github.com/mrtndy/pdf-merger): desktop application for merging PDFs and extracting pages, with thumbnail previews and file validation
 
 ## Notes
